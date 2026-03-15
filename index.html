@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Total Health — Privacy Policy</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #333; line-height: 1.7; background: #FFFBF7; }
+  .container { max-width: 720px; margin: 0 auto; padding: 48px 24px; }
+  h1.title { font-size: 32px; color: #E85A4F; text-align: center; margin-bottom: 4px; }
+  p.subtitle { text-align: center; color: #666; font-size: 16px; margin-bottom: 8px; }
+  p.date { text-align: center; color: #999; font-size: 14px; margin-bottom: 48px; padding-bottom: 24px; border-bottom: 2px solid #E85A4F; }
+  h2 { font-size: 22px; color: #222; margin: 36px 0 12px; }
+  h3 { font-size: 18px; color: #444; margin: 24px 0 8px; }
+  p { margin-bottom: 14px; font-size: 15px; }
+  ul { margin: 0 0 16px 24px; }
+  li { margin-bottom: 6px; font-size: 15px; }
+  .disclaimer { background: #FFF3F0; border-left: 3px solid #E85A4F; padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 20px 0; }
+  .contact { background: #F5F5F0; padding: 20px; border-radius: 8px; margin-top: 24px; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #130F0D; color: #FAFAF9; }
+    h2 { color: #FAFAF9; }
+    h3 { color: #ddd; }
+    .disclaimer { background: #1E1A16; }
+    .contact { background: #1E1A16; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+<h1 class="title">Total Health</h1>
+<p class="subtitle">Privacy Policy</p>
+<p class="date">Effective Date: March 15, 2026 &middot; Last Updated: March 15, 2026</p>
+<h2>1. Introduction</h2>
+<p>Total Health (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;) is a mobile application that provides personalized health, fitness, nutrition, and wellness guidance. This Privacy Policy explains how we collect, use, store, and protect your personal information when you use the Total Health app (the &ldquo;App&rdquo;).</p>
+<p>By using the App, you agree to the collection and use of information in accordance with this policy. If you do not agree, please do not use the App.</p>
+<h2>2. Information We Collect</h2>
+<h3>2a. Information You Provide Directly</h3>
+<p>When you create an account and complete onboarding, you provide:</p>
+<ul>
+<li><strong>Account information:</strong> name, email address (via Microsoft or Google OAuth)</li>
+<li><strong>Body composition data:</strong> biological sex, age, height, weight, weight goals, body fat percentage</li>
+<li><strong>Dietary information:</strong> meal frequency, energy levels, hydration habits, dietary type, food allergies, nutrition goals</li>
+<li><strong>Exercise information:</strong> activity level, injury history, workout environment preferences, fitness goals</li>
+<li><strong>Mental wellness information:</strong> stress levels, stress sources, coping mechanisms, mental health goals</li>
+<li><strong>Sleep information:</strong> hours of sleep, bedtime, sleep troubles, bedroom environment, pre-bed habits, caffeine intake</li>
+<li><strong>Location data:</strong> home and work addresses (used solely for commute buffer calculations in your health calendar)</li>
+</ul>
+<h3>2b. Information Collected Through App Features</h3>
+<ul>
+<li><strong>Meal logging:</strong> photos of food (processed for nutritional analysis), barcode scans, nutrition label photos, manually entered meals</li>
+<li><strong>Workout data:</strong> exercises completed, sets, reps, weight, duration</li>
+<li><strong>Health calendar events:</strong> your scheduled health tasks, completion status, and reflection notes</li>
+<li><strong>Points and progress:</strong> gamification scores, streaks, daily completion data</li>
+<li><strong>Bloodwork results:</strong> lab reports you upload (PDF parsing for biomarker extraction)</li>
+</ul>
+<h3>2c. Information from Third-Party Services</h3>
+<ul>
+<li><strong>Calendar data:</strong> events from Google Calendar or Microsoft Outlook (used to schedule health activities around your existing commitments)</li>
+<li><strong>Wearable device data:</strong> health metrics from Apple Health, Oura Ring, or WHOOP &mdash; only when you connect these services</li>
+</ul>
+<h3>2d. Automatically Collected Information</h3>
+<ul>
+<li><strong>Device information:</strong> device type, operating system version, app version</li>
+<li><strong>Crash and error reports:</strong> collected via Sentry for app stability (no personal health data is included)</li>
+<li><strong>Usage analytics:</strong> which features you use and how often (aggregated, not linked to health data)</li>
+</ul>
+<h2>3. How We Use Your Information</h2>
+<p>We use your information exclusively to provide and improve the App&rsquo;s services:</p>
+<ul>
+<li>Generate personalized health recommendations across nutrition, training, mental wellness, and sleep</li>
+<li>Build and maintain your weekly health calendar with time-optimized scheduling</li>
+<li>Calculate TDEE, macro targets, and caloric goals</li>
+<li>Track your progress toward health goals and provide coaching insights</li>
+<li>Analyze bloodwork results and compare biomarkers against optimal ranges</li>
+<li>Synchronize your health schedule with your personal and work calendars</li>
+<li>Send you scheduled reminders and notifications for health activities</li>
+<li>Diagnose and fix app crashes and performance issues</li>
+</ul>
+<p><strong>We do NOT use your data to serve advertisements. We do NOT sell your personal information to third parties. We do NOT use your health data for any purpose other than providing you with personalized health guidance within the App.</strong></p>
+<h2>4. Data Storage and Security</h2>
+<ul>
+<li>All data is encrypted in transit (TLS/SSL) and at rest (AES-256)</li>
+<li>Row Level Security (RLS) is enforced on all database tables</li>
+<li>Authentication is handled through secure OAuth providers &mdash; we never store your password</li>
+<li>API keys and secrets are stored server-side, never exposed to the client</li>
+<li>Bloodwork PDFs are processed server-side and only extracted biomarker data is stored</li>
+</ul>
+<h2>5. Data Sharing</h2>
+<ul>
+<li><strong>Service providers:</strong> Supabase (database), Sentry (error monitoring), Expo/EAS (app distribution)</li>
+<li><strong>Calendar providers:</strong> Google and Microsoft receive only authentication tokens necessary to read your calendar events</li>
+<li><strong>Wearable device providers:</strong> Data flows from your devices to the App, not the other way</li>
+<li><strong>Legal requirements:</strong> We may disclose information if required by law or legal process</li>
+</ul>
+<p><strong>We do NOT share, sell, or rent your personal health information to advertisers, data brokers, or any other third parties.</strong></p>
+<h2>6. Your Rights and Choices</h2>
+<ul>
+<li><strong>Access:</strong> View all data we hold about you within the App at any time</li>
+<li><strong>Correction:</strong> Update your profile and preferences at any time</li>
+<li><strong>Deletion:</strong> Request complete account deletion &mdash; we will delete your data within 30 days</li>
+<li><strong>Data portability:</strong> Request a copy of your data in machine-readable format</li>
+<li><strong>Disconnect services:</strong> Remove calendar and device integrations at any time</li>
+<li><strong>Notifications:</strong> Disable push notifications through device settings or the App</li>
+</ul>
+<h2>7. Children&rsquo;s Privacy</h2>
+<p>The App is not intended for children under the age of 13 (or 16 in the EEA). We do not knowingly collect personal information from children.</p>
+<h2>8. Health Data Disclaimer</h2>
+<div class="disclaimer">
+<p><strong>Total Health provides general wellness guidance and is NOT a medical device, medical service, or substitute for professional medical advice.</strong></p>
+<p>Always consult with a qualified healthcare professional before making significant changes to your diet, exercise routine, or health regimen. Bloodwork analysis features provide informational comparisons to reference ranges and should not be interpreted as medical diagnoses.</p>
+</div>
+<h2>9. Data Retention</h2>
+<p>We retain your data for as long as your account is active. If you delete your account, we will permanently delete all personal data within 30 days.</p>
+<h2>10. International Data Transfers</h2>
+<p>Your data may be processed and stored in the United States. By using the App, you consent to this transfer.</p>
+<h2>11. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. We will notify you of material changes by posting a notice in the App.</p>
+<h2>12. California Privacy Rights</h2>
+<p>California residents have the right to: know what personal information is collected; request deletion; opt out of sale (we do not sell data); and not be discriminated against for exercising privacy rights.</p>
+<h2>13. Contact Us</h2>
+<div class="contact">
+<p><strong>Total Health</strong></p>
+<p>Email: privacy@totalhealth.app</p>
+<p>Or through the App: Settings &gt; Contact Support</p>
+</div>
+</div>
+</body>
+</html>
